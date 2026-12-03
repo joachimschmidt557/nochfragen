@@ -233,8 +233,10 @@
           type="button"
           id="languageDropdownMenuButton"
           data-bs-toggle="dropdown"
-          aria-expanded="false">Language</button
+          aria-expanded="false"
         >
+          Language
+        </button>
 
         <ul class="dropdown-menu" aria-labelledby="languageDropdownMenuButton">
           {#each locales as locale (locale)}
@@ -360,8 +362,9 @@
 
       <a href={PUBLIC_IMPRINT_URL} rel="external" target="_blank">{m.app_imprint()}</a>
 
-      <a href={PUBLIC_PRIVACY_POLICY_URL} rel="external" target="_blank">{m.app_privacy_policy()}</a
-      >
+      <a href={PUBLIC_PRIVACY_POLICY_URL} rel="external" target="_blank">
+        {m.app_privacy_policy()}
+      </a>
     </p>
   </div>
 </main>

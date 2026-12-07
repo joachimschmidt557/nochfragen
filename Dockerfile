@@ -17,7 +17,7 @@ COPY package.json package-lock.json vite.config.js .env ./
 RUN npm i
 RUN npm run build
 
-FROM alpine:3.24 AS app
+FROM alpine:3.25 AS app
 
 WORKDIR /app
 COPY --from=backend /app/target/release/nochfragen /app/nochfragen

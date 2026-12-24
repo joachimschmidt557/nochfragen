@@ -14,7 +14,7 @@ COPY project.inlang ./project.inlang
 COPY messages ./messages
 COPY package.json package-lock.json vite.config.js .env ./
 
-RUN npm i
+RUN npm ci
 RUN npm run build
 
 FROM alpine:3.25 AS app
